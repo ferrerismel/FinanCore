@@ -1,0 +1,6 @@
+{
+  "name": "FinanCore",
+  "description": "Sistema profesional de finanzas personales offline-first con contabilidad de doble entrada, multimoneda con tasas históricas, presupuestos, inversiones e informes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
